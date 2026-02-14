@@ -1,4 +1,14 @@
-/*htable.h*/
+/*htable.h
+Developer: Dr Jonas Birch, from his course Coding a database server from scratch in C.
+
+Program Use: To create hashes based on string input.
+
+Development Notes:
+To compile the program, use the make in the linux command line.
+
+How to run program:
+In the linux command line enter: ./htable ExampleFileInput.txt Out2. Set the two parameters based on your needed input.
+*/
 #define _GNU_SOURCE
 #include <stdio.h>
 #include <unistd.h>
